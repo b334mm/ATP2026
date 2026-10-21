@@ -1,5 +1,5 @@
 # TPC1: Blockly Games
-## Autor
+# Autor
 - Beatriz Meireles Marinho
 - A114028
 - ![alt text](image-2.png)

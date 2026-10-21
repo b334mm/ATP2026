@@ -6,7 +6,7 @@
 
 
 # Resumo
-
+Criação de um jogo onde o jogador e o computador somam alternadamente um número de 1 a 10, e quem chegar exatamente a 100 ganha. O utilizador escolhe se quer que o computador jogue primeiro ou não.
 
 # Resultados
 [Ver código do jogo](TPC3.py)

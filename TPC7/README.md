@@ -3,7 +3,7 @@
 
 - ## tpc-1: listas em compreensão:
 - ## tpc-2
-- ## tpc-3: 
+- ## tpc-3: A rede social
 
 ## Autor
 - Beatriz Meireles Marinho
